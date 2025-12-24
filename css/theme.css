@@ -1,0 +1,47 @@
+/* Корпоративная тема АО АПО "Аврора" */
+:root {
+    --avrora-green: #2e7d32;
+    --avrora-light-green: #4caf50;
+    --avrora-dark-green: #1b5e20;
+    --avrora-gold: #ffb300;
+    --avrora-blue: #1976d2;
+}
+
+/* Обновляем цвета в основных элементах */
+header {
+    background: linear-gradient(135deg, var(--avrora-dark-green), var(--avrora-green));
+}
+
+button, .btn-primary {
+    background: var(--avrora-green);
+}
+
+button:hover {
+    background: var(--avrora-dark-green);
+}
+
+.legend-color.working, .status-working {
+    background: var(--avrora-light-green);
+}
+
+.tech-card.working {
+    border-left-color: var(--avrora-light-green);
+}
+
+/* Логотип и брендинг */
+.logo-placeholder {
+    font-family: 'Arial Black', sans-serif;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Анимация логотипа */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.logo:hover {
+    animation: pulse 1s infinite;
+}

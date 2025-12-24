@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АО АПО "Аврора" - Мониторинг техники</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🌾 Мониторинг сельхозтехники АО АПО "Аврора"</h1>
+        <div class="stats">
+            <span>Техника онлайн: <strong id="tech-count">0</strong></span>
+            <span>В работе: <strong id="working-count">0</strong></span>
+            <span>Обновлено: <strong id="update-time">--:--</strong></span>
+        </div>
+    </header>
+
+    <main>
+        <div class="controls">
+            <select id="type-filter">
+                <option value="all">Все типы техники</option>
+                <option value="tractor">Тракторы</option>
+                <option value="combine">Комбайны</option>
+            </select>
+            <button onclick="refreshData()">🔄 Обновить</button>
+        </div>
+
+        <div class="map-container">
+            <h2>🗺 Карта расположения техники</h2>
+            <div id="map">Карта загружается...</div>
+            <div class="legend">
+                <div class="legend-item"><span class="dot working"></span> В работе</div>
+                <div class="legend-item"><span class="dot idle"></span> Простой</div>
+                <div class="legend-item"><span class="dot repair"></span> Ремонт</div>
+            </div>
+        </div>
+
+        <div class="tech-list">
+            <h2>🚜 Список техники</h2>
+            <div id="tech-cards"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 АО АПО "Аврора". Курсовая работа.</p>
+    </footer>
+
+    <!-- Подключаем JavaScript файлы -->
+    <script src="js/data.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
